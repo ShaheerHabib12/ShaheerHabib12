@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="84" viewBox="0 0 900 84" role="img" aria-label="GitHub stats">
+<defs><linearGradient id="u" gradientUnits="userSpaceOnUse" x1="78" y1="0" x2="253" y2="0" spreadMethod="reflect"><stop offset="0.00" stop-color="#34d399"/><stop offset="0.33" stop-color="#2dd4bf"/><stop offset="0.67" stop-color="#fbbf24"/><stop offset="1.00" stop-color="#fb923c"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="0 0;175 0;0 0" dur="6s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#2e3035"/><stop offset="1" stop-color="#2e3035" stop-opacity="0"/></linearGradient></defs>
+<style>.t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}</style>
+<ellipse cx="40" cy="70" rx="20" ry="4" fill="#000" opacity=".5"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+<g ><polygon points="40,10 57.32,20.0 40,30 22.68,20.0" fill="#5eead4"/><polygon points="22.68,20.0 40,30 40,50 22.68,40.0" fill="#14b8a6"/><polygon points="40,30 57.32,20.0 57.32,40.0 40,50" fill="#115e59"/></g></g>
+<text class="t" x="78" y="40" font-size="27" font-weight="800" fill="#fafaf9">GitHub stats</text>
+<rect x="78" y="50" width="175" height="3" rx="1.5" fill="url(#u)"/>
+<rect x="259" y="51" width="635" height="1" fill="url(#fade)"/>
+<text class="t" x="78" y="74" font-size="14" fill="#a8a29e">Live numbers across all my public repositories</text>
+</svg>

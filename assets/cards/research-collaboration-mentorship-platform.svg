@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="172" viewBox="0 0 440 172" role="img" aria-label="RCMP · Research &amp; Mentorship Platform">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141518"/><stop offset="1" stop-color="#1c1d21"/></linearGradient>
+<linearGradient id="e" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#10b981"/><stop offset="1" stop-color="#f59e0b"/></linearGradient>
+<linearGradient id="tt" x1="0" x2="1"><stop offset="0" stop-color="#6ee7b7"/><stop offset="1" stop-color="#fcd34d"/></linearGradient>
+<linearGradient id="s" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".09"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="430" height="160" rx="16"/></clipPath></defs>
+<style>.t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}</style>
+<rect x="8" y="10" width="430" height="160" rx="16" fill="#000" opacity=".5"/>
+<rect x="1" y="1" width="430" height="160" rx="16" fill="url(#g)" stroke="url(#e)" stroke-width="1.6"/>
+<g clip-path="url(#c)"><rect x="-200" y="0" width="160" height="172" fill="url(#s)" transform="skewX(-20)">
+<animate attributeName="x" values="-200;640" dur="5s" begin="0.0s" repeatCount="indefinite"/></rect></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="3.6s" begin="-0.0s" repeatCount="indefinite"/><g ><polygon points="394,23 408.722,31.5 394,40 379.278,31.5" fill="#6ee7b7"/><polygon points="379.278,31.5 394,40 394,57 379.278,48.5" fill="#10b981"/><polygon points="394,40 408.722,31.5 408.722,48.5 394,57" fill="#065f46"/></g></g>
+<path transform="translate(22 26)" fill="#a8a29e" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>
+<text class="t" x="46" y="39" font-size="14.5" font-weight="700" fill="url(#tt)">RCMP · Research &amp; Mentorship Platform</text>
+<text class="t" x="24" y="76" font-size="13" fill="#d6d3d1">A research collaboration and mentorship platform</text><text class="t" x="24" y="96" font-size="13" fill="#d6d3d1">connecting students, researchers, and mentors through</text><text class="t" x="24" y="116" font-size="13" fill="#d6d3d1">project management, team coordination, supervision…</text>
+<circle cx="30" cy="142" r="6" fill="#f1e05a"/><text class="t" x="44" y="147" font-size="13" fill="#a8a29e">JavaScript</text><path transform="translate(141 134) scale(.8)" fill="#fbbf24" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/><text class="t" x="159" y="147" font-size="13" fill="#a8a29e">4</text><g transform="translate(336 128)"><rect width="80" height="24" rx="12" fill="#052e1a" stroke="#22c55e"/><circle cx="16" cy="12" r="4" fill="#22c55e"><animate attributeName="opacity" values="1;.25;1" dur="1.6s" repeatCount="indefinite"/></circle><text class="t" x="28" y="16.5" font-size="12" font-weight="700" fill="#86efac">LIVE</text></g>
+</svg>

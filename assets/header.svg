@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="Muhammad Shaheer Habib">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e0f11"/><stop offset="1" stop-color="#17181b"/></linearGradient>
+<radialGradient id="halo" cx=".5" cy=".42" r=".5"><stop offset="0" stop-color="#f59e0b" stop-opacity=".16"/><stop offset="1" stop-color="#f59e0b" stop-opacity="0"/></radialGradient>
+<radialGradient id="haloL" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#10b981" stop-opacity=".2"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+<radialGradient id="haloR" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f97316" stop-opacity=".18"/><stop offset="1" stop-color="#f97316" stop-opacity="0"/></radialGradient>
+<linearGradient id="hz" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1200" y2="0"><stop offset="0.00" stop-color="#34d399"/><stop offset="0.33" stop-color="#2dd4bf"/><stop offset="0.67" stop-color="#fbbf24"/><stop offset="1.00" stop-color="#fb923c"/></linearGradient>
+<linearGradient id="floor" gradientUnits="userSpaceOnUse" x1="0" y1="282" x2="0" y2="360"><stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/><stop offset=".6" stop-color="#34d399" stop-opacity=".3"/><stop offset="1" stop-color="#fbbf24" stop-opacity=".5"/></linearGradient>
+<linearGradient id="bar" x1="0" x2="1" spreadMethod="reflect"><stop offset="0.00" stop-color="#34d399"/><stop offset="0.33" stop-color="#2dd4bf"/><stop offset="0.67" stop-color="#fbbf24"/><stop offset="1.00" stop-color="#fb923c"/>
+<animateTransform attributeName="gradientTransform" type="translate" values="-1 0;1 0" dur="4s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="globe" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2dd4bf" stop-opacity=".22"/><stop offset=".55" stop-color="#34d399" stop-opacity=".08"/><stop offset="1" stop-color="#f97316" stop-opacity=".14"/></linearGradient>
+<linearGradient id="gstroke" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5eead4"/><stop offset="1" stop-color="#fbbf24"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#a8a29e" fill-opacity=".12"/></pattern>
+<clipPath id="card"><rect width="1200" height="360" rx="24"/></clipPath>
+<clipPath id="ground"><rect x="0" y="282" width="1200" height="78"/></clipPath>
+</defs>
+<style>
+.t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif}
+.fade{animation:fi 1.2s ease-out both}
+@keyframes fi{from{opacity:0}to{opacity:1}}
+</style>
+<g clip-path="url(#card)">
+<rect width="1200" height="360" fill="url(#bg)"/><rect width="1200" height="282" fill="url(#dots)"/>
+<ellipse cx="600" cy="150" rx="520" ry="200" fill="url(#halo)"/><ellipse cx="150" cy="170" rx="260" ry="170" fill="url(#haloL)"/><ellipse cx="1060" cy="150" rx="260" ry="170" fill="url(#haloR)"/>
+<g clip-path="url(#ground)"><rect x="0" y="282" width="1200" height="78" fill="#0b0b0d"/>
+<line x1="600" y1="252" x2="-840" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-750" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-660" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-570" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-480" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-390" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-300" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-210" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-120" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="-30" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="60" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="150" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="240" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="330" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="420" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="510" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="600" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="690" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="780" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="870" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="960" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1050" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1140" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1230" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1320" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1410" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1500" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1590" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1680" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1770" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1860" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="1950" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="600" y1="252" x2="2040" y2="400" stroke="url(#floor)" stroke-width="1"/>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-0.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-0.00s" repeatCount="indefinite"/></line>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-0.67s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-0.67s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-0.67s" repeatCount="indefinite"/></line>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-1.33s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-1.33s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-1.33s" repeatCount="indefinite"/></line>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-2.00s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-2.00s" repeatCount="indefinite"/></line>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-2.67s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-2.67s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-2.67s" repeatCount="indefinite"/></line>
+<line x1="0" x2="1200" y1="282" y2="282" stroke="url(#hz)" stroke-width="1"><animate attributeName="y1" values="282;364" dur="4s" begin="-3.33s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="y2" values="282;364" dur="4s" begin="-3.33s" repeatCount="indefinite" calcMode="spline" keyTimes="0;1" keySplines=".55 0 1 .45"/><animate attributeName="stroke-opacity" values="0;.55" dur="4s" begin="-3.33s" repeatCount="indefinite"/></line>
+<rect x="0" y="282" width="1200" height="1.5" fill="url(#hz)" opacity=".75"/></g>
+<g>
+<ellipse cx="130" cy="252" rx="76" ry="13" fill="#000" opacity=".45"/>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.5s" begin="-1.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><polygon points="58,206 130,242.0 130,254.0 58,218" fill="#047857"/><polygon points="130,242.0 202,206 202,218 130,254.0" fill="#064e3b"/><polygon points="130,170.0 202,206 130,242.0 58,206" fill="#34d399" fill-opacity=".28" stroke="#6ee7b7" stroke-width="1.4"/><circle cx="130" cy="206" r="3" fill="#6ee7b7"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" begin="-1.2s" repeatCount="indefinite"/></circle><text class="t" x="210" y="216" font-size="10.5" font-weight="700" letter-spacing="2" fill="#6ee7b7" fill-opacity=".85">DATA</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.5s" begin="-0.6s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><polygon points="58,162 130,198.0 130,210.0 58,174" fill="#b45309"/><polygon points="130,198.0 202,162 202,174 130,210.0" fill="#78350f"/><polygon points="130,126.0 202,162 130,198.0 58,162" fill="#fbbf24" fill-opacity=".28" stroke="#fcd34d" stroke-width="1.4"/><circle cx="130" cy="162" r="3" fill="#fcd34d"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" begin="-0.6s" repeatCount="indefinite"/></circle><text class="t" x="210" y="172" font-size="10.5" font-weight="700" letter-spacing="2" fill="#fcd34d" fill-opacity=".85">MODELS</text></g>
+<g><animateTransform attributeName="transform" type="translate" values="0 0;0 -6;0 0" dur="4.5s" begin="-0.0s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1"/><polygon points="58,118 130,154.0 130,166.0 58,130" fill="#c2410c"/><polygon points="130,154.0 202,118 202,130 130,166.0" fill="#7c2d12"/><polygon points="130,82.0 202,118 130,154.0 58,118" fill="#fb923c" fill-opacity=".28" stroke="#fdba74" stroke-width="1.4"/><circle cx="130" cy="118" r="3" fill="#fdba74"><animate attributeName="opacity" values="1;.3;1" dur="2.4s" begin="-0.0s" repeatCount="indefinite"/></circle><text class="t" x="210" y="128" font-size="10.5" font-weight="700" letter-spacing="2" fill="#fdba74" fill-opacity=".85">APPS</text></g>
+</g>
+<g><ellipse cx="1078" cy="248" rx="58" ry="12" fill="#000" opacity=".45"/><circle cx="1078" cy="158" r="64" fill="url(#globe)" stroke="url(#gstroke)" stroke-opacity=".9" stroke-width="1.4"/>
+<ellipse cx="1078" cy="105.6" rx="36.7" ry="5.9" fill="none" stroke="#34d399" stroke-opacity=".38"/>
+<ellipse cx="1078" cy="128.0" rx="56.5" ry="9.0" fill="none" stroke="#34d399" stroke-opacity=".38"/>
+<ellipse cx="1078" cy="158.0" rx="64.0" ry="10.2" fill="none" stroke="#34d399" stroke-opacity=".38"/>
+<ellipse cx="1078" cy="188.0" rx="56.5" ry="9.0" fill="none" stroke="#34d399" stroke-opacity=".38"/>
+<ellipse cx="1078" cy="210.4" rx="36.7" ry="5.9" fill="none" stroke="#34d399" stroke-opacity=".38"/>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-0.0s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-1.5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-3.0s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-4.5s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-6.0s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="1078" cy="158" rx="64" ry="64" fill="none" stroke="#fcd34d" stroke-opacity=".45"><animate attributeName="rx" values="64;0;64" keyTimes="0;.5;1" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1" dur="9s" begin="-7.5s" repeatCount="indefinite"/></ellipse>
+<g transform="rotate(-18 1078 158)"><path d="M 978 158 a 100 28 0 1 0 200 0 a 100 28 0 1 0 -200 0" fill="none" stroke="#fb923c" stroke-opacity=".55" stroke-dasharray="3 6"/><circle r="5" fill="#5eead4"><animateMotion dur="7s" repeatCount="indefinite" path="M 978 158 a 100 28 0 1 0 200 0 a 100 28 0 1 0 -200 0"/></circle></g></g>
+<text class="t" x="602.4" y="154" text-anchor="middle" font-size="50" font-weight="800" fill="#0a0a0b">Muhammad Shaheer Habib</text>
+<text class="t" x="601.8" y="153" text-anchor="middle" font-size="50" font-weight="800" fill="#1a1b1e">Muhammad Shaheer Habib</text>
+<text class="t" x="601.2" y="152" text-anchor="middle" font-size="50" font-weight="800" fill="#2a2b2f">Muhammad Shaheer Habib</text>
+<text class="t" x="600.6" y="151" text-anchor="middle" font-size="50" font-weight="800" fill="#44464c">Muhammad Shaheer Habib</text>
+<text class="t" x="600" y="150" text-anchor="middle" font-size="50" font-weight="800" fill="#fafaf9">Muhammad Shaheer Habib</text>
+<rect x="480" y="168" width="240" height="3" rx="1.5" fill="url(#bar)"/>
+<text class="t fade" x="600" y="210" text-anchor="middle" font-size="20" font-weight="600" fill="#e7e5e4" style="animation-delay:.3s">BSc (Hons) Computer Science  ·  University of Portsmouth</text>
+<text class="t fade" x="600" y="240" text-anchor="middle" font-size="15.5" fill="#a8a29e" style="animation-delay:.7s" letter-spacing="1">AI  ·  Generative AI  ·  Software Development  ·  Data Analytics</text>
+<rect width="1200" height="360" rx="24" fill="none" stroke="#2e3035"/></g></svg>
