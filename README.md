@@ -15,10 +15,12 @@
 
 <div align="center">
 
-🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**<br/>
+🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**, with **distinctions throughout** and one of the **top achievers of my batch**<br/>
+🏛️ Also studied at **GIKI** (Ghulam Ishaq Khan Institute) on the Erasmus+ **CATCH-VR** programme in AR, VR and Digital Twins<br/>
+🏆 Won **Best Project** in **AR, VR and Digital Twin** at GIKI<br/>
+📝 Active in **research**, with **publications**<br/>
 🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**<br/>
-🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation<br/>
-💼 Several projects below were built during the **CodeAlpha AI Internship**
+🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation
 
 </div>
 
