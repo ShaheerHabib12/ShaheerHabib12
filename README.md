@@ -9,12 +9,20 @@
 
 </div>
 
+<br/>
+
 <img src="assets/titles/about.svg" width="100%" alt="About me"/>
 
-- 🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**
-- 🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**
-- 🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation
-- 💼 Several projects below were built during the **CodeAlpha AI Internship**
+<div align="center">
+
+🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**<br/>
+🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**<br/>
+🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation<br/>
+💼 Several projects below were built during the **CodeAlpha AI Internship**
+
+</div>
+
+<br/>
 
 <img src="assets/titles/stack.svg" width="100%" alt="Tech stack"/>
 
@@ -25,6 +33,20 @@
 <!--TECH-STACK:END-->
 </div>
 
+<br/>
+
+<img src="assets/titles/live.svg" width="100%" alt="Live projects"/>
+
+<div align="center">
+<!--LIVE:START-->
+<a href="https://rcmp-team02.me"><img src="https://img.shields.io/badge/LIVE-RCMP%20%C2%B7%20Research%20%26%20Mentorship%20Platform-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: RCMP · Research &amp; Mentorship Platform"/></a>
+&nbsp;&nbsp;
+<a href="https://translation-theta-orpin.vercel.app"><img src="https://img.shields.io/badge/LIVE-Wayfare%20%C2%B7%20Language%20Translation%20Tool-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: Wayfare · Language Translation Tool"/></a>
+<!--LIVE:END-->
+</div>
+
+<br/>
+
 <img src="assets/titles/contrib3d.svg" width="100%" alt="My contributions in 3D"/>
 
 <div align="center">
@@ -33,12 +55,16 @@
 <img src="assets/legend-3d.svg" width="860" alt="Legend: each block is one day; taller, warmer blocks mean more contributions"/>
 </div>
 
+<br/>
+
 <img src="assets/titles/stats.svg" width="100%" alt="GitHub stats"/>
 
 <div align="center">
 <img src="assets/stats.svg" width="49%" alt="GitHub stats"/>
 <img src="assets/languages.svg" width="49%" alt="Most used languages"/>
 </div>
+
+<br/>
 
 <img src="assets/titles/featured.svg" width="100%" alt="Featured projects"/>
 
@@ -47,7 +73,6 @@
 <a href="https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform"><img src="assets/cards/research-collaboration-mentorship-platform.svg" width="49%" alt="research-collaboration-mentorship-platform"/></a><a href="https://github.com/ShaheerHabib12/Language-Translation-Tool"><img src="assets/cards/Language-Translation-Tool.svg" width="49%" alt="Language-Translation-Tool"/></a>
 <a href="https://github.com/ShaheerHabib12/CarCare-Hub-Database"><img src="assets/cards/CarCare-Hub-Database.svg" width="49%" alt="CarCare-Hub-Database"/></a><a href="https://github.com/ShaheerHabib12/Object-Detection-and-Tracking"><img src="assets/cards/Object-Detection-and-Tracking.svg" width="49%" alt="Object-Detection-and-Tracking"/></a>
 <a href="https://github.com/ShaheerHabib12/Music-Generation-AI"><img src="assets/cards/Music-Generation-AI.svg" width="49%" alt="Music-Generation-AI"/></a><a href="https://github.com/ShaheerHabib12/FAQ-Chatbot"><img src="assets/cards/FAQ-Chatbot.svg" width="49%" alt="FAQ-Chatbot"/></a>
-<br/><a href="https://rcmp-team02.me"><img src="https://img.shields.io/badge/Live-RCMP-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: research-collaboration-mentorship-platform"/></a> <a href="https://translation-theta-orpin.vercel.app"><img src="https://img.shields.io/badge/Live-Wayfare-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: Language-Translation-Tool"/></a>
 <!--FEATURED:END-->
 </div>
 
@@ -71,6 +96,8 @@
 </details>
 <!--ALL-REPOS:END-->
 
+<br/>
+
 <img src="assets/titles/latest.svg" width="100%" alt="Recently updated"/>
 
 <!--LATEST:START-->
@@ -82,6 +109,8 @@
 | [**Enterprise-Network-Design**](https://github.com/ShaheerHabib12/Enterprise-Network-Design) | A Cisco Packet Tracer enterprise network developed as part of the University of Portsmout… | - | 2026-07-10 |
 | [**Graphix-GUI-Application**](https://github.com/ShaheerHabib12/Graphix-GUI-Application) | A Python GUI application developed using the Graphix library as part of the University of… | Python | 2026-07-10 |
 <!--LATEST:END-->
+
+<br/>
 
 <img src="assets/titles/snake.svg" width="100%" alt="Contribution snake"/>
 
@@ -97,4 +126,6 @@
 
 <img src="assets/footer.svg" width="100%" alt=""/>
 
+<div align="center">
 <sub>This page rebuilds itself every 5 minutes from my GitHub activity, so new repos, languages and contributions show up on their own.</sub>
+</div>
