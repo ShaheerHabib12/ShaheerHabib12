@@ -16,9 +16,10 @@
 <div align="center">
 
 🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**<br/>
+🥽 Erasmus+ **CATCH-VR Summer School** on AR and VR at **GIKI** (2026)<br/>
+🏛️ Experience with **PITB** (Punjab Information Technology Board)<br/>
 🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**<br/>
-🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation<br/>
-💼 Several projects below were built during the **CodeAlpha AI Internship**
+🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation
 
 </div>
 
