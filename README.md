@@ -16,9 +16,12 @@
 <div align="center">
 
 🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**<br/>
+🏛️ Also studied at **GIKI** (Ghulam Ishaq Khan Institute) on the Erasmus+ **CATCH-VR** programme in AR, VR and Digital Twins<br/>
+🏆 Won **Best Project** in **AR, VR and Digital Twin** at GIKI<br/>
+📝 **Research:** abstract accepted for the *Journal of Applied Research in Higher Education* special issue on language teaching and literacy in the age of generative AI, with the full scoping review in progress<br/>
+📖 **Writing:** a book chapter on assessing generative AI-assisted multimodal composing in ESP/LSP, in preparation<br/>
 🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**<br/>
-🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation<br/>
-💼 Several projects below were built during the **CodeAlpha AI Internship**
+🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation
 
 </div>
 
