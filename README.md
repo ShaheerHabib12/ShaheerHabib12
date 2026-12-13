@@ -15,7 +15,7 @@
 
 <div align="center">
 
-🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**<br/>
+🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**, with **distinctions throughout** and one of the **top achievers of my batch**<br/>
 🏛️ Also studied at **GIKI** (Ghulam Ishaq Khan Institute) on the Erasmus+ **CATCH-VR** programme in AR, VR and Digital Twins<br/>
 🏆 Won **Best Project** in **AR, VR and Digital Twin** at GIKI<br/>
 📝 **Research:** abstract accepted for the *Journal of Applied Research in Higher Education* special issue on language teaching and literacy in the age of generative AI, with the full scoping review in progress<br/>
