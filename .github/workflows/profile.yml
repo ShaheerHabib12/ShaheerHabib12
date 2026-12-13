@@ -44,6 +44,9 @@ jobs:
             dist/snake.svg?palette=github-light&color_snake=#f97316&color_dots=#ebedf0,#a7f3d0,#34d399,#fbbf24,#f97316
             dist/snake-dark.svg?palette=github-dark&color_snake=#fb923c&color_dots=#1f2023,#047857,#34d399,#fbbf24,#fb923c
 
+      - name: Add month and day labels and the end-of-loop card to the snake
+        run: python3 scripts/snake_extras.py
+
       - name: Commit changes, if any
         run: |
           git config user.name "Muhammad Shaheer Habib"

@@ -135,7 +135,9 @@ def fetch_contributions(username: str, token: str) -> dict:
             continue  # today with no contributions yet doesn't break the streak
         else:
             break
+    week_starts = [w["contributionDays"][0]["date"] for w in cc["contributionCalendar"]["weeks"] if w["contributionDays"]]
     return {
+        "week_starts": week_starts,
         "total": cc["contributionCalendar"]["totalContributions"],
         "commits": cc["totalCommitContributions"], "prs": cc["totalPullRequestContributions"],
         "issues": cc["totalIssueContributions"], "current_streak": current, "longest_streak": longest,
@@ -188,9 +190,20 @@ CUBE_SETS = [("#6ee7b7", "#10b981", "#065f46"), ("#fcd34d", "#f59e0b", "#92400e"
 SPECTRUM = ["#34d399", "#2dd4bf", "#fbbf24", "#fb923c"]
 
 
-def spectrum_stops() -> str:
-    n = len(SPECTRUM) - 1
-    return "".join(f'<stop offset="{i / n:.2f}" stop-color="{c}"/>' for i, c in enumerate(SPECTRUM))
+# The GitHub stats cards get their own shades so they stand apart from the featured cards.
+STATS_SPECTRUM = ["#fb7185", "#f472b6", "#fda4af", "#fcd34d"]
+STATS_CUBES = [("#fda4af", "#fb7185", "#9f1239"), ("#f9a8d4", "#ec4899", "#9d174d"),
+               ("#fed7aa", "#fdba74", "#c2410c"), ("#fde68a", "#fcd34d", "#a16207")]
+
+
+def spectrum_stops(colors: list[str] | None = None) -> str:
+    colors = colors or SPECTRUM
+    n = len(colors) - 1
+    return "".join(f'<stop offset="{i / n:.2f}" stop-color="{c}"/>' for i, c in enumerate(colors))
+
+
+def plural(n: int, word: str) -> str:
+    return f"{n} {word}" if n == 1 else f"{n} {word}s"
 
 
 # --------------------------------------------------------------------------- header
@@ -318,8 +331,8 @@ def typing_svg(lines: list[str]) -> str:
 def card_frame(W: int, H: int, title: str, inner: str, label: str) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{x(label)}">
 <defs><linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141518"/><stop offset="1" stop-color="#1c1d21"/></linearGradient>
-<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">{spectrum_stops()}</linearGradient>
-<linearGradient id="ttl" x1="0" x2="1">{spectrum_stops()}</linearGradient></defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">{spectrum_stops(STATS_SPECTRUM)}</linearGradient>
+<linearGradient id="ttl" x1="0" x2="1">{spectrum_stops(STATS_SPECTRUM)}</linearGradient></defs>
 <style>.t{{font-family:{FONT}}} .f{{animation:f .7s ease-out both}} @keyframes f{{from{{opacity:0;transform:translateX(-6px)}}to{{opacity:1;transform:none}}}}</style>
 <rect x="6" y="8" width="{W - 8}" height="{H - 10}" rx="16" fill="#000" opacity=".45"/>
 <rect x="1" y="1" width="{W - 8}" height="{H - 10}" rx="16" fill="url(#cbg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="1.5"/>
@@ -337,7 +350,7 @@ def stats_svg(data: dict, cfg: dict) -> str:
     rows = []
     if c:
         rows += [("Contributions (last year)", c["total"]), ("Commits", c["commits"]), ("Pull requests", c["prs"]),
-                 ("Current streak", f'{c["current_streak"]} days'), ("Longest streak", f'{c["longest_streak"]} days')]
+                 ("Current streak", plural(c["current_streak"], "day")), ("Longest streak", plural(c["longest_streak"], "day"))]
     rows += [("Public repositories", len(repos)), ("Stars earned", stars), ("Languages used", len(langs))]
     rows = rows[:8]
     inner = []
@@ -345,7 +358,7 @@ def stats_svg(data: dict, cfg: dict) -> str:
     for i, (k, v) in enumerate(rows):
         cx = col_x[i // 4]
         y = 72 + (i % 4) * 34
-        ci = CUBE_SETS[i % len(CUBE_SETS)]
+        ci = STATS_CUBES[i % len(STATS_CUBES)]
         inner.append(f'<g class="f" style="animation-delay:{0.15 * i:.2f}s">'
                      + iso_cube(cx + 7, y - 6, 7, *ci)
                      + f'<text class="t" x="{cx + 22}" y="{y}" font-size="13.5" fill="#d6d3d1">{x(k)}</text>'
@@ -652,6 +665,9 @@ def main() -> None:
         write(ASSETS / "titles" / f"{slug}.svg", section_title_svg(title, sub, i))
     write(ASSETS / "legend-3d.svg", legend_svg("3d"))
     write(ASSETS / "legend-snake.svg", legend_svg("snake"))
+    c = data.get("contributions") or {}
+    if c.get("week_starts"):
+        write(ASSETS / "calendar.json", json.dumps({"total": c["total"], "week_starts": c["week_starts"]}) + "\n")
 
     by_name = {r["name"]: r for r in data["repos"]}
     written = []
