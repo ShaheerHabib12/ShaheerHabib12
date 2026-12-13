@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="500" height="210" viewBox="0 0 500 210" role="img" aria-label="Most used languages">
 <defs><linearGradient id="cbg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#141518"/><stop offset="1" stop-color="#1c1d21"/></linearGradient>
-<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0.00" stop-color="#34d399"/><stop offset="0.33" stop-color="#2dd4bf"/><stop offset="0.67" stop-color="#fbbf24"/><stop offset="1.00" stop-color="#fb923c"/></linearGradient>
-<linearGradient id="ttl" x1="0" x2="1"><stop offset="0.00" stop-color="#34d399"/><stop offset="0.33" stop-color="#2dd4bf"/><stop offset="0.67" stop-color="#fbbf24"/><stop offset="1.00" stop-color="#fb923c"/></linearGradient></defs>
+<linearGradient id="edge" x1="0" y1="0" x2="1" y2="1"><stop offset="0.00" stop-color="#fb7185"/><stop offset="0.33" stop-color="#f472b6"/><stop offset="0.67" stop-color="#fda4af"/><stop offset="1.00" stop-color="#fcd34d"/></linearGradient>
+<linearGradient id="ttl" x1="0" x2="1"><stop offset="0.00" stop-color="#fb7185"/><stop offset="0.33" stop-color="#f472b6"/><stop offset="0.67" stop-color="#fda4af"/><stop offset="1.00" stop-color="#fcd34d"/></linearGradient></defs>
 <style>.t{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif} .f{animation:f .7s ease-out both} @keyframes f{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}</style>
 <rect x="6" y="8" width="492" height="200" rx="16" fill="#000" opacity=".45"/>
 <rect x="1" y="1" width="492" height="200" rx="16" fill="url(#cbg)" stroke="url(#edge)" stroke-opacity=".7" stroke-width="1.5"/>
