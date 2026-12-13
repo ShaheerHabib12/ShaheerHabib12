@@ -455,9 +455,10 @@ def footer_svg() -> str:
 SECTIONS = [
     ("about", "About me", "Who I am and what I build"),
     ("stack", "Tech stack", "Languages and tools, updated as I use new ones"),
+    ("live", "Live projects", "My apps you can open and use right now"),
     ("contrib3d", "My contributions in 3D", "A year of my GitHub activity as a city of blocks"),
     ("stats", "GitHub stats", "Live numbers across all my public repositories"),
-    ("featured", "Featured projects", "Hand-picked work, with links to the live sites"),
+    ("featured", "Featured projects", "Hand-picked work from my studies, internship and own ideas"),
     ("latest", "Recently updated", "The repositories I pushed to most recently"),
     ("snake", "Contribution snake", "A snake that eats every day I contributed"),
 ]
@@ -585,13 +586,18 @@ def featured_md(data: dict, cfg: dict, written: list[str]) -> str:
     rows = []
     for i in range(0, len(cells), 2):
         rows.append("".join(cells[i:i + 2]))
-    live = [(n, u) for n, u in cfg.get("live_sites", {}).items() if n in written]
-    if live:
-        badges = " ".join(
-            f'<a href="{x(u)}"><img src="https://img.shields.io/badge/Live-{x(cfg.get("featured_titles", {}).get(n, n.replace("-", " ")).split(" · ")[0].replace("-", "--").replace(" ", "%20"))}-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: {x(n)}"/></a>'
-            for n, u in live)
-        rows.append(f"<br/>{badges}")
     return "\n".join(rows)
+
+
+def live_md(cfg: dict) -> str:
+    """One badge per live site, centred, with a little space between them."""
+    from urllib.parse import quote
+    badges = []
+    for name, url in cfg.get("live_sites", {}).items():
+        title = cfg.get("featured_titles", {}).get(name, name.replace("-", " "))
+        msg = quote(title.replace("-", "--").replace("_", "__"), safe="")
+        badges.append(f'<a href="{x(url)}"><img src="https://img.shields.io/badge/LIVE-{msg}-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live site: {x(title)}"/></a>')
+    return "\n&nbsp;&nbsp;\n".join(badges) if badges else "<sub>No live sites yet.</sub>"
 
 
 def latest_md(data: dict, cfg: dict) -> str:
@@ -660,6 +666,7 @@ def main() -> None:
     readme_path = ROOT / "README.md"
     readme = readme_path.read_text(encoding="utf-8")
     readme = replace_section(readme, "TECH-STACK", tech_stack_md(data, cfg))
+    readme = replace_section(readme, "LIVE", live_md(cfg))
     readme = replace_section(readme, "FEATURED", featured_md(data, cfg, written))
     readme = replace_section(readme, "LATEST", latest_md(data, cfg))
     readme = replace_section(readme, "ALL-REPOS", all_repos_md(data, cfg))
