@@ -1,0 +1,54 @@
+name: Update profile README
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "*/5 * * * *" # every 5 minutes, the shortest interval GitHub allows
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-readme
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Build stats, language and project cards, and README sections
+        run: python3 scripts/build_profile.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+
+      - name: Generate 3D contribution graph
+        uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+          SETTING_JSON: .github/profile-3d-settings.json
+
+      - name: Generate contribution snake
+        uses: Platane/snk/svg-only@v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=#f97316&color_dots=#ebedf0,#a7f3d0,#34d399,#fbbf24,#f97316
+            dist/snake-dark.svg?palette=github-dark&color_snake=#fb923c&color_dots=#1f2023,#047857,#34d399,#fbbf24,#fb923c
+
+      - name: Commit changes, if any
+        run: |
+          git config user.name "Muhammad Shaheer Habib"
+          git config user.email "shaheerhabib12@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "chore: refresh profile"
+            git push
+          fi

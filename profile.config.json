@@ -1,0 +1,49 @@
+{
+  "username": "ShaheerHabib12",
+  "name": "Muhammad Shaheer Habib",
+  "headline": "BSc (Hons) Computer Science  \u00b7  University of Portsmouth",
+  "focus": "AI  \u00b7  Generative AI  \u00b7  Software Development  \u00b7  Data Analytics",
+  "typing_lines": [
+    "Computer Science student @ University of Portsmouth",
+    "Building with AI and generative AI",
+    "Software development and data analytics",
+    "Exploring emerging technologies"
+  ],
+  "typing_latest_push": true,
+  "featured": [
+    "research-collaboration-mentorship-platform",
+    "Language-Translation-Tool",
+    "CarCare-Hub-Database",
+    "Object-Detection-and-Tracking",
+    "Music-Generation-AI",
+    "FAQ-Chatbot"
+  ],
+  "featured_titles": {
+    "Language-Translation-Tool": "Wayfare \u00b7 Language Translation Tool",
+    "research-collaboration-mentorship-platform": "RCMP \u00b7 Research & Mentorship Platform"
+  },
+  "tools": [
+    "react",
+    "nodejs",
+    "express",
+    "vite",
+    "flask",
+    "tensorflow",
+    "sklearn",
+    "opencv",
+    "postgres",
+    "git",
+    "github",
+    "githubactions"
+  ],
+  "exclude_repos": [
+    "ShaheerHabib12",
+    "ShaheerHabib12.github.io"
+  ],
+  "exclude_languages": [],
+  "latest_count": 5,
+  "live_sites": {
+    "research-collaboration-mentorship-platform": "https://rcmp-team02.me",
+    "Language-Translation-Tool": "https://translation-theta-orpin.vercel.app"
+  }
+}
