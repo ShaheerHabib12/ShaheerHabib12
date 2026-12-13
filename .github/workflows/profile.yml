@@ -33,6 +33,9 @@ jobs:
           USERNAME: ${{ github.repository_owner }}
           SETTING_JSON: .github/profile-3d-settings.json
 
+      - name: Add numbers to every axis of the radar chart
+        run: python3 scripts/radar_labels.py
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3.5.0
         with:
