@@ -13,16 +13,32 @@
 
 <img src="assets/titles/about.svg" width="100%" alt="About me"/>
 
-<div align="center">
-
-🎓 BSc (Hons) Computer Science student at the **University of Portsmouth**, with **distinctions throughout** and one of the **top achievers of my batch**<br/>
-🏛️ Also studied at **GIKI** (Ghulam Ishaq Khan Institute) on the Erasmus+ **CATCH-VR** programme in AR, VR and Digital Twins<br/>
-🏆 Won **Best Project** in **AR, VR and Digital Twin** at GIKI<br/>
-📝 Active in **research**, with **publications**<br/>
-🤖 Interested in **AI and generative AI**, **software development**, **data analytics** and **emerging technologies**<br/>
-🧪 Projects span full-stack web apps, relational databases, computer vision, NLP chatbots and deep-learning music generation
-
-</div>
+<table align="center">
+  <tr>
+    <td width="170">🎓&nbsp;&nbsp;<b>Education</b></td>
+    <td>BSc (Hons) Computer Science, <b>University of Portsmouth</b><br/>Distinctions throughout and one of the top achievers of my batch<br/>Also studied at <b>GIKI</b> (Ghulam Ishaq Khan Institute)</td>
+  </tr>
+  <tr>
+    <td>💼&nbsp;&nbsp;<b>Experience</b></td>
+    <td>Internships at <b>PITB</b>, <b>Pakistan Network Press</b> and others</td>
+  </tr>
+  <tr>
+    <td>🏆&nbsp;&nbsp;<b>Achievements</b></td>
+    <td><b>Best Project</b> in AR, VR and Digital Twin at GIKI</td>
+  </tr>
+  <tr>
+    <td>📝&nbsp;&nbsp;<b>Research</b></td>
+    <td>Active in research, with publications</td>
+  </tr>
+  <tr>
+    <td>🤖&nbsp;&nbsp;<b>Interests</b></td>
+    <td>AI and generative AI · Software development · Data analytics · Emerging technologies</td>
+  </tr>
+  <tr>
+    <td>🧪&nbsp;&nbsp;<b>Projects</b></td>
+    <td>Full-stack web apps · Databases · Computer vision · NLP chatbots · Deep-learning music generation</td>
+  </tr>
+</table>
 
 <br/>
 
