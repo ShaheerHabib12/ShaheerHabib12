@@ -46,8 +46,8 @@
 
 <div align="center">
 <!--TECH-STACK:START-->
-<img src="https://skillicons.dev/icons?i=py,html,postgres,js,react,nodejs,express,vite,flask,tensorflow,sklearn,opencv&perline=12&theme=dark" alt="Tech stack: py, html, postgres, js, react, nodejs, express, vite, flask, tensorflow, sklearn, opencv"/><br/>
-<img src="https://skillicons.dev/icons?i=git,github,githubactions&perline=12&theme=dark" alt="Tech stack: git, github, githubactions"/><br/>
+<img src="https://skillicons.dev/icons?i=js,py,css,postgres,html,docker,react,nodejs,express,vite,flask,tensorflow&perline=12&theme=dark" alt="Tech stack: js, py, css, postgres, html, docker, react, nodejs, express, vite, flask, tensorflow"/><br/>
+<img src="https://skillicons.dev/icons?i=sklearn,opencv,git,github,githubactions&perline=12&theme=dark" alt="Tech stack: sklearn, opencv, git, github, githubactions"/><br/>
 <!--TECH-STACK:END-->
 </div>
 
@@ -88,19 +88,20 @@
 
 <div align="center">
 <!--FEATURED:START-->
-<a href="https://github.com/ShaheerHabib12/Language-Translation-Tool"><img src="assets/cards/Language-Translation-Tool.svg" width="49%" alt="Language-Translation-Tool"/></a><a href="https://github.com/ShaheerHabib12/CarCare-Hub-Database"><img src="assets/cards/CarCare-Hub-Database.svg" width="49%" alt="CarCare-Hub-Database"/></a>
-<a href="https://github.com/ShaheerHabib12/Object-Detection-and-Tracking"><img src="assets/cards/Object-Detection-and-Tracking.svg" width="49%" alt="Object-Detection-and-Tracking"/></a><a href="https://github.com/ShaheerHabib12/Music-Generation-AI"><img src="assets/cards/Music-Generation-AI.svg" width="49%" alt="Music-Generation-AI"/></a>
-<a href="https://github.com/ShaheerHabib12/FAQ-Chatbot"><img src="assets/cards/FAQ-Chatbot.svg" width="49%" alt="FAQ-Chatbot"/></a>
+<a href="https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform"><img src="assets/cards/research-collaboration-mentorship-platform.svg" width="49%" alt="research-collaboration-mentorship-platform"/></a><a href="https://github.com/ShaheerHabib12/Language-Translation-Tool"><img src="assets/cards/Language-Translation-Tool.svg" width="49%" alt="Language-Translation-Tool"/></a>
+<a href="https://github.com/ShaheerHabib12/CarCare-Hub-Database"><img src="assets/cards/CarCare-Hub-Database.svg" width="49%" alt="CarCare-Hub-Database"/></a><a href="https://github.com/ShaheerHabib12/Object-Detection-and-Tracking"><img src="assets/cards/Object-Detection-and-Tracking.svg" width="49%" alt="Object-Detection-and-Tracking"/></a>
+<a href="https://github.com/ShaheerHabib12/Music-Generation-AI"><img src="assets/cards/Music-Generation-AI.svg" width="49%" alt="Music-Generation-AI"/></a><a href="https://github.com/ShaheerHabib12/FAQ-Chatbot"><img src="assets/cards/FAQ-Chatbot.svg" width="49%" alt="FAQ-Chatbot"/></a>
 <!--FEATURED:END-->
 </div>
 
 <!--ALL-REPOS:START-->
 <details>
-<summary><b>📂 View all 9 repositories</b></summary>
+<summary><b>📂 View all 10 repositories</b></summary>
 
 | Repository | What it is | Language | ⭐ | Last push | Live |
 |---|---|---|---|---|---|
 | [**Language-Translation-Tool**](https://github.com/ShaheerHabib12/Language-Translation-Tool) | A web-based language translation application developed during the CodeAlpha AI Internship… | HTML | 1 | 2026-12-13 | [Open](https://translation-theta-orpin.vercel.app) |
+| [**research-collaboration-mentorship-platform**](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform) | A  research collaboration and mentorship platform connecting students, researchers, and m… | JavaScript | 3 | 2026-12-13 | [Open](https://rcmp-team02.me) |
 | [**novaflow-ai-social-automation**](https://github.com/ShaheerHabib12/novaflow-ai-social-automation) | NovaFlow AI is a production-quality AI Social Automation Platform that generates AI-power… | - | 0 | 2026-07-29 | - |
 | [**CarCare-Hub-Database**](https://github.com/ShaheerHabib12/CarCare-Hub-Database) | A PostgreSQL relational database system developed as part of the University of Portsmouth… | PLpgSQL | 2 | 2026-07-11 | - |
 | [**Enterprise-Network-Design**](https://github.com/ShaheerHabib12/Enterprise-Network-Design) | A Cisco Packet Tracer enterprise network developed as part of the University of Portsmout… | - | 0 | 2026-07-10 | - |
@@ -121,10 +122,10 @@
 | Repository | What it is | Language | Last push |
 |---|---|---|---|
 | [**Language-Translation-Tool**](https://github.com/ShaheerHabib12/Language-Translation-Tool) | A web-based language translation application developed during the CodeAlpha AI Internship… | HTML | 2026-12-13 |
+| [**research-collaboration-mentorship-platform**](https://github.com/ShaheerHabib12/research-collaboration-mentorship-platform) | A  research collaboration and mentorship platform connecting students, researchers, and m… | JavaScript | 2026-12-13 |
 | [**CarCare-Hub-Database**](https://github.com/ShaheerHabib12/CarCare-Hub-Database) | A PostgreSQL relational database system developed as part of the University of Portsmouth… | PLpgSQL | 2026-07-11 |
 | [**Enterprise-Network-Design**](https://github.com/ShaheerHabib12/Enterprise-Network-Design) | A Cisco Packet Tracer enterprise network developed as part of the University of Portsmout… | - | 2026-07-10 |
 | [**Graphix-GUI-Application**](https://github.com/ShaheerHabib12/Graphix-GUI-Application) | A Python GUI application developed using the Graphix library as part of the University of… | Python | 2026-07-10 |
-| [**SmartHome-System-Python**](https://github.com/ShaheerHabib12/SmartHome-System-Python) | A Python-based Smart Home Management System developed as part of the University of Portsm… | Python | 2026-07-10 |
 <!--LATEST:END-->
 
 <br/>
